@@ -15,7 +15,7 @@ describe('Hero', () => {
     render(<Hero />);
 
     const heading = screen.getByRole('heading', { level: 1 });
-    expect(heading).toHaveTextContent("Michael D'Angelo");
+    expect(heading).toHaveTextContent("Prateek Raj");
   });
 
   it('describes the current work and Promptfoo joining OpenAI', () => {
@@ -39,7 +39,7 @@ describe('Hero', () => {
     expect(codexSecurityLink).toHaveClass('hero-highlight');
 
     expect(container.querySelector('.hero-tagline')).toHaveTextContent(
-      "I'm a Member of the Technical Staff at OpenAI, working on Promptfoo and Codex Security. I help secure AI systems and use AI to find software vulnerabilities. I co-founded Promptfoo before it joined OpenAI in 2026.",
+      "Front-End DevOps Engineer, 10+ years UI experience, 7 years React, Azure DevOps/platform migration, TypeScript, React Native, Angular/Lit, CI/CD, etc.",
     );
   });
 
